@@ -1,0 +1,10 @@
+1. One production per line
+2. Format: NonTerminal -> production1 | production2 | ...
+3. Use -> as arrow symbol
+4. Use | to separate alternatives
+5. Terminals can be lowercase letters (a,b,c...), operators(+,-,*...) or keywords (id,num...)
+6. Non-terminals must be multi-character names starting with uppercase (Expr, Term, Factor etc)
+    - Single-character non-terminals (E, T, F, etc.) are NOT allowed
+7. For null, use "epsilon" or "@" (without quotes)
+
+8.(Custom rule) Start symbols must always be written on the first line of the grammar

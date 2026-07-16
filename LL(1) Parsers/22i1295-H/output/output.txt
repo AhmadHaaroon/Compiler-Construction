@@ -1,0 +1,4 @@
+Rejected
+
+Errors:
+Syntax Error at token 6: expected TermPrime but found (

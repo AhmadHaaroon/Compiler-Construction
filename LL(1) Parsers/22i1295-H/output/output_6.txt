@@ -1,0 +1,4 @@
+Rejected
+
+Errors:
+Syntax Error at token 2: expected TermPrime but found id

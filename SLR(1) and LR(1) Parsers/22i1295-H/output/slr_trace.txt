@@ -1,0 +1,74 @@
+Input 1: if id then
+Input: if id then $
+Step | Stack | Input | Action
+-----|--------------------------|----------------------------|---------------------------
+1 | 0 | if id then $ | shift 2
+2 | 2 0 | id then $ | shift 5
+3 | 5 2 0 | then $ | reduce Expr -> id
+4 | 4 2 0 | then $ | shift 6
+5 | 6 4 2 0 | $ | ERROR
+
+Result: REJECTED
+
+Input 2: else other
+Input: else other $
+Step | Stack | Input | Action
+-----|--------------------------|----------------------------|---------------------------
+1 | 0 | else other $ | ERROR
+
+Result: REJECTED
+
+Input 3: if then other
+Input: if then other $
+Step | Stack | Input | Action
+-----|--------------------------|----------------------------|---------------------------
+1 | 0 | if then other $ | shift 2
+2 | 2 0 | then other $ | ERROR
+
+Result: REJECTED
+
+Input 4: if id other
+Input: if id other $
+Step | Stack | Input | Action
+-----|--------------------------|----------------------------|---------------------------
+1 | 0 | if id other $ | shift 2
+2 | 2 0 | id other $ | shift 5
+3 | 5 2 0 | other $ | ERROR
+
+Result: REJECTED
+
+Input 5: if id then other else
+Input: if id then other else $
+Step | Stack | Input | Action
+-----|--------------------------|----------------------------|---------------------------
+1 | 0 | if id then other else $ | shift 2
+2 | 2 0 | id then other else $ | shift 5
+3 | 5 2 0 | then other else $ | reduce Expr -> id
+4 | 4 2 0 | then other else $ | shift 6
+5 | 6 4 2 0 | other else $ | shift 3
+6 | 3 6 4 2 0 | else $ | reduce Stmt -> other
+7 | 7 6 4 2 0 | else $ | reduce Stmt -> if Expr then Stmt
+8 | 1 0 | else $ | ERROR
+
+Result: REJECTED
+
+Input 6: if id then if id then other else
+Input: if id then if id then other else $
+Step | Stack | Input | Action
+-----|--------------------------|----------------------------|---------------------------
+1 | 0 | if id then if id then other else $ | shift 2
+2 | 2 0 | id then if id then other else $ | shift 5
+3 | 5 2 0 | then if id then other else $ | reduce Expr -> id
+4 | 4 2 0 | then if id then other else $ | shift 6
+5 | 6 4 2 0 | if id then other else $ | shift 2
+6 | 2 6 4 2 0 | id then other else $ | shift 5
+7 | 5 2 6 4 2 0 | then other else $ | reduce Expr -> id
+8 | 4 2 6 4 2 0 | then other else $ | shift 6
+9 | 6 4 2 6 4 2 0 | other else $ | shift 3
+10 | 3 6 4 2 6 4 2 0 | else $ | reduce Stmt -> other
+11 | 7 6 4 2 6 4 2 0 | else $ | reduce Stmt -> if Expr then Stmt
+12 | 7 6 4 2 0 | else $ | reduce Stmt -> if Expr then Stmt
+13 | 1 0 | else $ | ERROR
+
+Result: REJECTED
+

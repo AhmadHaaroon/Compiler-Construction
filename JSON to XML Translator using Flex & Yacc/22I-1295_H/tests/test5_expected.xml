@@ -1,0 +1,14 @@
+<root>
+  <course>Compilers</course>
+  <students>
+    <item>
+      <name>Zaid</name>
+      <grade>95</grade>
+    </item>
+    <item>
+      <name>Hana</name>
+      <grade/>
+    </item>
+  </students>
+  <active>true</active>
+</root>

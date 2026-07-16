@@ -1,0 +1,8 @@
+{
+  "course": "Compilers",
+  "students": [
+    { "name": "Zaid", "grade": 95 },
+    { "name": "Hana", "grade": null }
+  ],
+  "active": true
+}

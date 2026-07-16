@@ -1,0 +1,4 @@
+Rejected
+
+Errors:
+Syntax Error at token 3: expected Factor but found *

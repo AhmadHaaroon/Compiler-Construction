@@ -1,0 +1,21 @@
+STATE	$	else	id	if	other	then	Stmt	Expr	
+0	-	-	-	s2	s3	-	1	-	
+1	accept	-	-	-	-	-	-	-	
+2	-	-	s5	-	-	-	-	4	
+3	rStmt -> other	-	-	-	-	-	-	-	
+4	-	-	-	-	-	s6	-	-	
+5	-	-	-	-	-	rExpr -> id	-	-	
+6	-	-	-	s8	s9	-	7	-	
+7	rStmt -> if Expr then Stmt	s10	-	-	-	-	-	-	
+8	-	-	s5	-	-	-	-	11	
+9	rStmt -> other	rStmt -> other	-	-	-	-	-	-	
+10	-	-	-	s2	s3	-	12	-	
+11	-	-	-	-	-	s13	-	-	
+12	rStmt -> if Expr then Stmt else Stmt	-	-	-	-	-	-	-	
+13	-	-	-	s8	s9	-	14	-	
+14	rStmt -> if Expr then Stmt	s15	-	-	-	-	-	-	
+15	-	-	-	s8	s9	-	16	-	
+16	rStmt -> if Expr then Stmt else Stmt	rStmt -> if Expr then Stmt else Stmt	-	-	-	-	-	-	
+
+Conflicts:
+ACTION[14, else] conflict: s15 / rStmt -> if Expr then Stmt

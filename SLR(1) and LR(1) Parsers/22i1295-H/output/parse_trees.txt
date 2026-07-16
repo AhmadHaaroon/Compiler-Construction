@@ -1,0 +1,54 @@
+Input 1: if id then
+SLR(1) Parse Tree:
+No parse tree generated.
+
+LR(1) Parse Tree:
+No parse tree generated.
+
+----------------------------------------
+
+Input 2: else other
+SLR(1) Parse Tree:
+No parse tree generated.
+
+LR(1) Parse Tree:
+No parse tree generated.
+
+----------------------------------------
+
+Input 3: if then other
+SLR(1) Parse Tree:
+No parse tree generated.
+
+LR(1) Parse Tree:
+No parse tree generated.
+
+----------------------------------------
+
+Input 4: if id other
+SLR(1) Parse Tree:
+No parse tree generated.
+
+LR(1) Parse Tree:
+No parse tree generated.
+
+----------------------------------------
+
+Input 5: if id then other else
+SLR(1) Parse Tree:
+No parse tree generated.
+
+LR(1) Parse Tree:
+No parse tree generated.
+
+----------------------------------------
+
+Input 6: if id then if id then other else
+SLR(1) Parse Tree:
+No parse tree generated.
+
+LR(1) Parse Tree:
+No parse tree generated.
+
+----------------------------------------
+

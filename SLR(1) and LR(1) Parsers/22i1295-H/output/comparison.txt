@@ -1,0 +1,8 @@
+SLR(1) States: 10
+LR(1) States: 17
+
+SLR(1) Conflicts: 1
+LR(1) Conflicts: 1
+
+SLR(1) Accepted Strings: 0
+LR(1) Accepted Strings: 0

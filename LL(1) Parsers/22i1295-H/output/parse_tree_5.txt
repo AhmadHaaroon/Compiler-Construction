@@ -1,0 +1,24 @@
+Expr
+  Term
+    Factor
+      (
+      Expr
+        Term
+          Factor
+            (
+            Expr
+              Term
+                Factor
+                  id
+                TermPrime
+                  @
+              ExprPrimePrime
+                @
+            )
+          TermPrime
+            @
+        ExprPrimePrime
+          @
+      )
+    TermPrime
+  ExprPrimePrime

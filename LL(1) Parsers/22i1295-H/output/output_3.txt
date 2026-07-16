@@ -1,0 +1,4 @@
+Rejected
+
+Errors:
+Syntax Error at token 4: expected Term but found )
